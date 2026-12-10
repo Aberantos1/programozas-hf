@@ -4,7 +4,7 @@
 # A játékot 2026/2027/1 félév Programozás Tantárgy beadandójára írtam. 
 # A játék a 2048 játék újraírása. A szabályok megegyeznek az OG-val. Színes lapokat kell csúsztatni egy 4x4-es táblán, nyerés ha eléred a 2048-at
 
-# Controls
+# Controls:
 # - arrows : Tálca döntése
 # - S : save (mentés)
 # - l : open saved game
