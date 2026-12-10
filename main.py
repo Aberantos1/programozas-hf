@@ -98,7 +98,7 @@ class Game:  # A játékablakot, eseményeket, mentést és kirajzolást irány�
                 self.high_score = board.score  # Rekord frissítése
                 self.save_high_score()  # Rekord mentése fájlba
             return board  # Visszatér a betöltött táblával
-        except (FileNotFoundError, json.JSONDecodeError, KeyError, TypeError, ValueError):  # Bármilyen hiba esetén
+        except (FileNotFoundError, json.JSONDecodeError, KeyError, TypeError, ValueError, AttributeError):  # Bármilyen hiba esetén
             return Board()  # Biztonságosan új játékot indítunk kivétel helyett
 
     def save_game(self, notify=False):  # Játékállás mentése atomi fájlcserével
