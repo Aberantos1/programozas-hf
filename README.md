@@ -13,7 +13,9 @@ A játék a 2048 játék újraírása. A szabályok megegyeznek az OG-val. Szín
 # AI-használata: 
 A játék az órai anyagok felhasználával készült, r/pygame posztok, valamin yt-n nézett tips & tricks videókból. Főleg hibák javítrására, oktatási célra, valamint önellenőrzés célal lett használva. A kód 90%-át én írtam, korábbi órai projektekből merítve.
 AI által javasolt kódjavítási elemek:
+
 AI javasolt elem  ->  mit javított  <- amit eredetileg használtam
+
 - @classmethod  ->  példányt hoz létre __init__ nélkül, hogy ne kerüljön véletlen csempe a betöltött táblára  <-  b = Board(), majd b.grid = ..., b.score = ... felülírással
 - os.replace + .tmp  ->  atomi mentés: ha írás közben áll le, a régi mentés ép marad  <-  sima open(SAVE_FILE, "w")
 - json.load / json.dump  ->  szótár <-> szöveg  <-  soronként kiírt számok
